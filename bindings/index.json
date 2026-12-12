@@ -1,0 +1,63 @@
+{
+  "__DB_FISH": [
+    "fish-01.json"
+  ],
+  "__DB_ISLAND": [
+    "island-01.json"
+  ],
+  "__DB_ITEM_POOL": [
+    "item_pool-01.json"
+  ],
+  "__DB_MAPCHART": [
+    "mapchart-01.json"
+  ],
+  "__DB_UPGRADE": [
+    "upgrade-01.json"
+  ],
+  "__DB_CONTRACT": [
+    "contract-01.json"
+  ],
+  "__DB_COOK": [
+    "cook-01.json"
+  ],
+  "__DB_CUBE": [
+    "cube-01.json"
+  ],
+  "__DB_BUFF": [
+    "buff-01.json"
+  ],
+  "__DB_ENCHANT": [
+    "enchant-01.json"
+  ],
+  "__DB_ITEM": [
+    "item-01.json",
+    "item-02.json",
+    "item-03.json",
+    "item-04.json",
+    "item-05.json",
+    "item-06.json",
+    "item-07.json",
+    "item-08.json",
+    "item-09.json",
+    "item-10.json",
+    "item-11.json",
+    "item-12.json"
+  ],
+  "__DB_MOB": [
+    "mob-01.json"
+  ],
+  "__DB_NPC": [
+    "npc-01.json",
+    "npc-02.json"
+  ],
+  "__DB_BIOME": [
+    "biome-01.json"
+  ],
+  "__DB_EVENT": [
+    "event-01.json"
+  ],
+  "__DB_QUEST": [
+    "quest-01.json",
+    "quest-02.json"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  [1,"blood_sun",[2],"K_EVENT_NAME_01","text"],
+  [3,"merman_invasion",[2],"K_EVENT_NAME_03","text"],
+  [4,"merman_invasion_palace",[2],"K_EVENT_NAME_04","text"],
+  [5,"merman_altar_01",[2],"K_EVENT_NAME_08","text"],
+  [6,"merman_altar_02",[2],"K_EVENT_NAME_05","text"],
+  [7,"merman_altar_03",[2],"K_EVENT_NAME_07","text"],
+  [8,"merman_altar_04",[2],"K_EVENT_NAME_06","text"],
+  [9,"penguin_invasion",[2],"K_EVENT_NAME_09","text"],
+  [10,"fungal_vandalism_01",[2],"K_EVENT_NAME_10","text"],
+  [11,"fungal_vandalism_02",[2],"K_EVENT_NAME_10","text"],
+  [12,"pirate_invasion",[2],"K_EVENT_NAME_02","text"],
+  [13,"sea_assault_coraline_fields",[2],"K_EVENT_NAME_11","text"],
+  [14,"ash_elemental_assault",[2],"K_EVENT_NAME_11","text"],
+  [15,"boss_kraken_assault",[2],"K_EVENT_NAME_11","text"],
+  [16,"mage_assault",[2],"K_EVENT_NAME_11","text"],
+  [17,"sea_assault_ghostlands",[2],"K_EVENT_NAME_11","text"],
+  [18,"sea_assault_jungle",[2],"K_EVENT_NAME_11","text"],
+  [19,"sea_assault_volcano",[2],"K_EVENT_NAME_11","text"],
+  [20,"sea_assault_day",[2],"K_EVENT_NAME_11","text"],
+  [21,"sea_assault_night",[2],"K_EVENT_NAME_11","text"]
+]
