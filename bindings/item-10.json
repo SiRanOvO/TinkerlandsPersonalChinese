@@ -201,7 +201,7 @@
   [2592,"accesory_orc_amulet",[19],"K_ITEM_DESC_ORC_AMULET","index"],
   [2593,"accesory_bloodstained_whetstone",[2],"K_ITEM_NAME_BLOODSTAINED_WHETSTONE","text"],
   [2594,"accesory_idol_of_hatred",[2],"K_ITEM_NAME_IDOL_OF_HATRED","text"],
-  [2595,"accesory_goblin_mint",[2],"K_ITEM_NAME_GOBLIN_MINT","text"],
+  [2595,"accesory_goblin_mint",[2],"K_ITEM_NAME_ORC_MINT","text"],
   [2596,"orc_chest",[2],"K_ITEM_NAME_ORC_CHEST","text"],
   [2597,"torch_wood_black",[2],"K_ITEM_NAME_WOODEN_TORCH_BLACK","text"],
   [2598,"torch_wood_blue",[2],"K_ITEM_NAME_WOODEN_TORCH_BLUE","text"],

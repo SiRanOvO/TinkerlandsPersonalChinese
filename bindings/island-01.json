@@ -48,5 +48,7 @@
   [26,"T4_OPTIONAL_hive",[2],"K_ISLAND_HIVE","text"],
   [26,"T4_OPTIONAL_hive",[12],"K_ISLAND_HIVE_DESC","text"],
   [38,"T3_OPTIONAL_industrial",[2],"K_ISLAND_RUSTY_FACTORY","text"],
-  [38,"T3_OPTIONAL_industrial",[12],"K_ISLAND_RUSTY_FACTORY_DESC","text"]
+  [38,"T3_OPTIONAL_industrial",[12],"K_ISLAND_RUSTY_FACTORY_DESC","text"],
+  [39,"T6_OPTIONAL_xmas",[2],"K_ISLAND_XMAS","text"],
+  [39,"T6_OPTIONAL_xmas",[12],"K_ISLAND_XMAS_DESC","text"]
 ]

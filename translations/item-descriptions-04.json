@@ -10,7 +10,6 @@
   "K_ITEM_DESC_ORC_AMULET": "武器蓄力时间缩短25%。",
   "K_ITEM_DESC_BLOODSTAINED_WHETSTONE": "消耗相当于生命值上限10%的/n生命值，等量提高伤害。",
   "K_ITEM_DESC_IDOL_OF_HATRED": "击败敌人后，敌人刷新加快。",
-  "K_ITEM_DESC_GOBLIN_MINT": "冲刺后1秒内伤害提高30%。",
   "K_ITEM_DESC_PET_BABY_ORC": "召唤一个小兽人宠物。",
   "K_ITEM_DESC_PET_PAXILLUS_SEEDLING": "召唤一个帕克西勒斯幼苗宠物。",
   "K_ITEM_DESC_DYE_TABLE": "可以用来调制染料。",
@@ -59,7 +58,6 @@
   "K_ITEM_DESC_BUDDHA_PALM": "- 攻击速度降低50%。/n- 投掷伤害提高250%。",
   "K_ITEM_DESC_CORAL_SLING": "有50%的几率额外投出2件投掷物。",
   "K_ITEM_DESC_FLAME_GAUNTLET": "- 投掷物最多可穿透3个敌人。/n- 投掷物有25%的几率使敌人燃烧。",
-  "K_ITEM_DESC_MIRROR_THIMBLE": "投掷物会在敌人之间弹射。",
   "K_ITEM_DESC_SPIKED_ARMBAND": "- 攻击速度降低50%。/n- 投掷伤害提高200%。",
   "K_ITEM_DESC_SPIRITUAL_INKWELL": "- 召唤物获得5%的吸血效果。/n- 召唤物在夜间进入狂暴状态。",
   "K_ITEM_DESC_PIRATE_UPGRADE_MORE_DROPS": "永久使敌人以额外7.77%的几率掉落双倍战利品。",
@@ -107,7 +105,6 @@
   "K_ITEM_DESC_CORALHORSE": "使你进入潮湿状态。",
   "K_ITEM_DESC_LAVA_ANGEL": "恢复150点生命值。/n使你燃烧。",
   "K_ITEM_DESC_ISOPOD": "有5%的几率免受伤害。",
-  "K_ITEM_DESC_AMMONITE": "免疫击退。",
   "K_ITEM_DESC_STINGRAY": "恢复1至300点生命值。",
   "K_ITEM_DESC_FLOUNDER": "恢复1至300点魔力值。",
   "K_ITEM_DESC_SUNKOI": "白天生命值上限提高100点。",
@@ -206,6 +203,7 @@
   "K_ITEM_DESC_RECIPE_SOLAR_HELMET_04": "用白昼岛的材料制作树精头盔，适合投掷流派。",
   "K_ITEM_DESC_SHIP_HARPOON_TIER_01": "互动后向附近的敌人发射鱼叉，造成相当于其生命值10%的伤害。",
   "K_ITEM_DESC_SHIP_CANNON": "互动后向附近的敌人发射炮弹，造成相当于其生命值33%的伤害。",
-  "K_ITEM_DESC_CANDY_CANE": "射出冰块。",
-  "K_ITEM_DESC_ICE_CANNON": "以冰为弹药。"
+  "K_ITEM_DESC_CANDY_CANE": "击中敌人时生成小拐杖糖。",
+  "K_ITEM_DESC_ICE_CANNON": "以冰为弹药。",
+  "K_ITEM_DESC_GOBLIN_MINT": "冲刺后1秒内伤害提高30%。"
 }

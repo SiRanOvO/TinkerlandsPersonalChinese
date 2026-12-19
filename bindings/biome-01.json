@@ -66,5 +66,8 @@
   [68,"industrial_outside",[15],"K_BIOME_55","text"],
   [69,"industrial_inside",[15],"K_BIOME_57","text"],
   [70,"industrial_outside_factory",[15],"K_BIOME_56","text"],
-  [71,"grasslands_bee",[15],"K_BIOME_01","text"]
+  [71,"grasslands_bee",[15],"K_BIOME_01","text"],
+  [72,"xmas",[15],"K_BIOME_58","text"],
+  [73,"xmas_interior",[15],"K_BIOME_58","text"],
+  [74,"xmas_boss",[15],"K_BIOME_58","text"]
 ]

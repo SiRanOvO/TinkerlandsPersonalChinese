@@ -1,4 +1,5 @@
 {
+  "K_NPC_DIALOGUE_GUMS_01": "这个地方是不是不太一样了？",
   "K_NPC_LORE_ELECTRICIAN": "据电工说，他去研究丛林神庙里的机关，一不小心惊醒了羽蛇，这才落进了它嘴里。还是带上他吧，跟着我们安全些。",
   "K_NPC_LORE_ROBOT": "我们在火山实验室里找到了这台机器人。它像台便携式回收机，喂什么就吞什么。光看它把东西碾碎，我就能看上好几个小时。",
   "K_NPC_LORE_PENGUIN": "不知是哪位天才让这只企鹅见识了垄断有多可怕。不过，有他在，我们出海时就不怕损失钱财了。得请他加入家园。",
@@ -27,10 +28,8 @@
   "K_NPC_DIALOGUE_SCIENTIST_01": "我要让他们见识见识，让所有人都见识见识！",
   "K_NPC_DIALOGUE_PIRATE_LEADER_01": "你以为耍点小聪明，就能从我手底下溜走？",
   "K_NPC_DIALOGUE_TRASHMAN_01": "你眼里的破烂，没准就是别人眼里的宝贝。",
+  "K_NPC_DIALOGUE_CARPENTER_NO_QUEST": "想学盖房子？来看看我这儿有什么好货！",
   "K_NPC_NAME_ELECTRICIAN_01": "瓦特森",
-  "K_NPC_NAME_PIRATE_MONKEY": "扎尤斯",
-  "K_NPC_NAME_GEORGE": "乔尔乔",
   "K_NPC_NAME_SCIENTIST": "玛迪",
-  "K_NPC_NAME_TRASHMAN": "巴巴",
   "K_NPC_DIALOGUE_JESTER_GUADALINDIE": "[shake][rainbow]感谢你参加2026年瓜达琳迪活动！[/shake][/rainbow]/n/n如果你喜欢《造作海岛》，可以在Steam上找到试玩版和抢先体验版。"
 }

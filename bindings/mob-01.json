@@ -273,7 +273,12 @@
   [295,"mimic_volcan",[3],"K_MOB_NAME_220","text"],
   [296,"mimic_day",[3],"K_MOB_NAME_221","text"],
   [297,"mimic_night",[3],"K_MOB_NAME_222","text"],
-  [298,"christmas_gift_box",[3],"K_MOB_NAME_223","text"],
-  [299,"christmas_slime",[3],"K_MOB_NAME_224","text"],
-  [300,"boss_christmas",[3],"K_MOB_NAME_225","text"]
+  [298,"xmas_gift_box",[3],"K_MOB_NAME_223","text"],
+  [299,"xmas_slime",[3],"K_MOB_NAME_224","text"],
+  [300,"boss_xmas",[3],"K_MOB_NAME_225","text"],
+  [301,"boss_xmas_02",[3],"K_MOB_NAME_225","text"],
+  [302,"boss_xmas_03",[3],"K_MOB_NAME_225","text"],
+  [303,"xmas_nutcracker",[3],"K_MOB_NAME_226","text"],
+  [304,"xmas_elf",[3],"K_MOB_NAME_227","text"],
+  [305,"xmas_snowman",[3],"K_MOB_NAME_228","text"]
 ]

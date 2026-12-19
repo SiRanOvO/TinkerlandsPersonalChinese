@@ -46,11 +46,6 @@
   "K_NPC_DIALOGUE_CARPENTER_01": "多谢你救了我！说来好笑，我这个木匠连住的地方都没有。得先有间屋子，我才能帮你修船。",
   "K_NPC_DIALOGUE_CARPENTER_CANT_FIX": "我倒是想帮忙。说来好笑，我一个木匠，自己还[#yellow]没房子住呢。",
   "K_NPC_DIALOGUE_CARPENTER_SHIP_FIX": "船我能修，就差这些材料了。[#materials]",
-  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_01": "我可以帮你[#yellow]扩建主舱[#white]。",
-  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_02": "我可以在船上[#yellow]开辟一块种植区[#white]。",
-  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_03": "我可以给船[#yellow]加个地下室[#white]。",
-  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_04": "我可以帮你[#yellow]扩建地下室[#white]。",
-  "K_NPC_DIALOGUE_CARPENTER_SHIP_NO_UPGRADES": "我拿你送来的材料盖了座城堡。往后啊，就不用再给你干活啦！",
   "K_NPC_DIALOGUE_CARPENTER_SHIP_NO_MATERIALS": "材料还差点儿，凑齐了再来找我吧。",
   "K_NPC_CARPENTER_CUTSCENE_01": "我讨厌飞起来的感觉……",
   "K_NPC_DIALOGUE_CHEF_02": "想活得长久，就样样吃一点，什么都别贪多。",
@@ -178,5 +173,10 @@
   "K_NPC_LORE_NURSE": "护士趁机躲到岛屿深处，想偷个闲，结果还是被我们找到了。偏偏大家成天跟怪物打架，她的病人反倒比以前更多了。",
   "K_NPC_LORE_MINER": "找矿工并不难，循着火药的痕迹和爆炸声走就行。当然，还得下矿井。毕竟是找矿工嘛。",
   "K_NPC_LORE_SKELETON": "这家伙死了还这么活蹦乱跳！以前碰上的骷髅大多想要我们的命，这位倒好，给我们的糖果和惊吓一样多。再说，他那顶帽子真漂亮。",
-  "K_NPC_LORE_SUMMONER": "我们在鬼境找到了召唤师。跟别的邪教徒不同，他穿着一身蓝衣。他说自己早已脱离了那个血腥的教派，一心研究灵魂和死灵法术。真是个好人。"
+  "K_NPC_LORE_SUMMONER": "我们在鬼境找到了召唤师。跟别的邪教徒不同，他穿着一身蓝衣。他说自己早已脱离了那个血腥的教派，一心研究灵魂和死灵法术。真是个好人。",
+  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_01": "我可以帮你[#yellow]扩建主舱[#white]。",
+  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_02": "我可以在船上[#yellow]开辟一块种植区[#white]。",
+  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_03": "我可以给船[#yellow]加个地下室[#white]。",
+  "K_NPC_DIALOGUE_CARPENTER_SHIP_UPGRADE_04": "我可以帮你[#yellow]扩建地下室[#white]。",
+  "K_NPC_DIALOGUE_CARPENTER_SHIP_NO_UPGRADES": "我拿你送来的材料盖了座城堡。往后啊，就不用再给你干活啦！"
 }

@@ -135,5 +135,8 @@
   [499,"food_spawn_rate_50",[54],"K_BUFF_DESC_SPAWN_RATE_DOWN","text"],
   [500,"potion_musical",[54],"K_BUFF_DESC_MUSICAL_DAMAGE","text"],
   [501,"potion_summon",[54],"K_BUFF_DESC_SUMMON_DAMAGE","text"],
-  [502,"alt_state_thorns",[54],"K_BUFF_DESC_THORNS","text"]
+  [502,"alt_state_thorns",[54],"K_BUFF_DESC_THORNS","text"],
+  [523,"cable_block",[54],"K_BUFF_DESC_CABLE_BLOCK","text"],
+  [524,"cable_block_vision",[54],"K_BUFF_DESC_CABLE_BLOCK_VISION","text"],
+  [537,"xmas_lucky_tree",[54],"K_BUFF_DESC_XMAS_LUCKY_TREE","text"]
 ]

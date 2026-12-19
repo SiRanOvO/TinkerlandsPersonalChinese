@@ -145,7 +145,7 @@
   "K_ITEM_DESC_WITCH_ARMOR": {"buffs":["magic_damage_20","mp_consume_80"],"column":32,"stats":["20%","20%"]},
   "K_ITEM_DESC_GRIM_REAPER_HELMET": {"buffs":["hp_max_20","flee_chance_10","melee_damage_15"],"stats":["20","10%","15%"]},
   "K_ITEM_DESC_TRIBE_SET_03": {"buffs":["tribe_throwable_generate_tomahawk"],"stats":["25%"]},
-  "K_ITEM_DESC_DAY_ARMOR_MELEE": {"buffs":["endless_day","solar_armor_set_melee"],"stats":["35%","25%"]},
+  "K_ITEM_DESC_DAY_ARMOR_MELEE": {"buffs":["endless_day","solar_armor_set_melee","damage_received_75"],"stats":["35%","25%"]},
   "K_ITEM_DESC_NIGHT_ARMOR_MELEE": {"buffs":["endless_night","lunar_armor_set_melee"],"stats":["35%","5%"]},
   "K_ITEM_DESC_GRIM_REAPER_ARMOR_SUMMONER": {"buffs":["hp_regen_050","summon_damage_15"],"stats":["50%","15%"]},
   "K_ITEM_DESC_GRIM_REAPER_ARMOR_BARD": {"buffs":["damage_5_on_beat_miss","hp_max_20","musical_damage_20"],"stats":["20","20%","5%"]},

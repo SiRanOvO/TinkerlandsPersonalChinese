@@ -192,5 +192,20 @@
   [209,"statue_mimic_day",[12],"K_QUEST_REWARD_03","text"],
   [210,"statue_mimic_night",[3],"K_QUEST_DESC_15","text"],
   [210,"statue_mimic_night",[6],"K_QUEST_TITLE_15","text"],
-  [210,"statue_mimic_night",[12],"K_QUEST_REWARD_03","text"]
+  [210,"statue_mimic_night",[12],"K_QUEST_REWARD_03","text"],
+  [211,"statue_xmas_slime",[3],"K_QUEST_DESC_15","text"],
+  [211,"statue_xmas_slime",[6],"K_QUEST_TITLE_15","text"],
+  [211,"statue_xmas_slime",[12],"K_QUEST_REWARD_03","text"],
+  [212,"statue_xmas_gift_box",[3],"K_QUEST_DESC_15","text"],
+  [212,"statue_xmas_gift_box",[6],"K_QUEST_TITLE_15","text"],
+  [212,"statue_xmas_gift_box",[12],"K_QUEST_REWARD_03","text"],
+  [213,"statue_xmas_nutcracker",[3],"K_QUEST_DESC_15","text"],
+  [213,"statue_xmas_nutcracker",[6],"K_QUEST_TITLE_15","text"],
+  [213,"statue_xmas_nutcracker",[12],"K_QUEST_REWARD_03","text"],
+  [214,"statue_xmas_elf",[3],"K_QUEST_DESC_15","text"],
+  [214,"statue_xmas_elf",[6],"K_QUEST_TITLE_15","text"],
+  [214,"statue_xmas_elf",[12],"K_QUEST_REWARD_03","text"],
+  [215,"statue_xmas_snowman",[3],"K_QUEST_DESC_15","text"],
+  [215,"statue_xmas_snowman",[6],"K_QUEST_TITLE_15","text"],
+  [215,"statue_xmas_snowman",[12],"K_QUEST_REWARD_03","text"]
 ]

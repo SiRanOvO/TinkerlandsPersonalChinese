@@ -7,13 +7,12 @@ import json
 from pathlib import Path
 import re
 import zipfile
+from siranlib import LANGUAGES, check_version, script_record, verify_package
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '1.1.1'
+VERSION = '1.1.2'
 DISPLAY_NAME = 'SiRan‘s Presonal Chinese'
 PACKAGE_NAME = f'{DISPLAY_NAME}_{VERSION}.zip'
-LANGUAGES = ('english', 'spanish', 'french', 'german', 'portuguese', 'japanese',
-             'korean', 'chinese_traditional', 'chinese_simplified', 'russian')
 
 
 def native_text(value):
@@ -35,7 +34,7 @@ def load_catalog(game):
     for name, expected in read_data("data/languages.json").items():
         path = game / "languages" / (name + ".lang")
         if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
-            raise ValueError(f"Use Steam build 27119567 language files for this source snapshot: {name}")
+            raise ValueError(f"Use Steam build 27515571 language files for this source snapshot: {name}")
         with path.open(encoding="utf-8-sig", newline="") as stream:
             reader = csv.reader(stream)
             next(reader)
@@ -85,6 +84,7 @@ def legacy_atlas(archive):
 
 
 def build(game, archive):
+    check_version(VERSION)
     from validate_catalog import validate
     audit, translated = load_catalog(game)
     effects = load_effects()
@@ -140,8 +140,7 @@ def build(game, archive):
     script = script.replace('@FONT_METRICS@', json.dumps(json.dumps(metrics['glyphs'], ensure_ascii=False), ensure_ascii=False))
     script = script.replace('@FONT_ATLAS@', json.dumps(base64.b64encode(atlas).decode('ascii')))
     script_key = 'ShusiranChinese@main'
-    record = {'id': 65010, 'key': script_key, 'event': 'E_CS_EVENT.None',
-              'code': script.replace(',', '#$#').replace('"', '%$%')}
+    record = script_record(script_key, 65010, script)
     with zipfile.ZipFile(destination, 'w', zipfile.ZIP_DEFLATED) as archive:
         archive.comment = f'{DISPLAY_NAME} {VERSION}'.encode('utf-8')
         for language in LANGUAGES:
@@ -156,8 +155,7 @@ def build(game, archive):
             assert json.loads(archive.read(language)) == payloads[language]
             assert payloads[language] == {}
         assert len(archive.namelist()) == 11
-        restored = json.loads(archive.read('scripts/' + script_key + '.json'))['code']
-        assert restored.replace('%$%', '"').replace('#$#', ',') == script
+        verify_package(archive, {'scripts/' + script_key + '.json': script})
     print(f'{destination.name}: {len(translated)} reviewed, {len(patch)} replacements')
     return destination
 

@@ -38,5 +38,15 @@
     "K_ITEM_NAME_FUNGAL_LAMP_RED",
     "Red Fungal Lamp",
     "红色菌菇灯"
+  ],
+  [
+    "K_ITEM_NAME_ELK_ANTLERS",
+    "Elk Antlers",
+    "Elk Antlers"
+  ],
+  [
+    "K_ITEM_DESC_REINDEER_ANTLERS",
+    "Dashing deals damage and knocks back enemies.",
+    "突进会造成伤害并击退敌人。"
   ]
 ]

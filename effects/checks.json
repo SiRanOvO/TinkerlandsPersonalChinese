@@ -761,16 +761,18 @@
   "solar_armor_set_melee": [
     [
       [
+        19
+      ],
+      35
+    ]
+  ],
+  "damage_received_75": [
+    [
+      [
         59,
         "damage_multiplier"
       ],
       0.75
-    ],
-    [
-      [
-        19
-      ],
-      35
     ]
   ],
   "fish_enemy_chance": [

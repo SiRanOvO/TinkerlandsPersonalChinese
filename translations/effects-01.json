@@ -62,7 +62,7 @@
   "K_BUFF_DESC_MEGA_SPAWN_RATE_DOWN": "大幅降低敌人出现的频率。",
   "K_BUFF_DESC_MANASTEAL_FATIGUE": "不能再吸魔。",
   "K_BUFF_DESC_SLOW_RESISTANCE": "免疫减速。",
-  "K_BUFF_DESC_CURSE_RESISTANCE": "免疫诅咒。",
+  "K_BUFF_DESC_DAMAGE_REDUCED_50": "所有伤害降低{amount}%。",
   "K_BUFF_DESC_SCARED_MOUNT": "你的坐骑受到了惊吓，骑乘时移动速度降低{amount}%。",
   "K_BUFF_DESC_BARNACLE": "降低移动速度和受到的伤害。",
   "K_BUFF_DESC_DASH_HP": "冲刺时恢复5%的生命值。",
@@ -82,6 +82,10 @@
   "K_BUFF_DESC_DASH_HP_MP": "冲刺时恢复{amount}%的生命值和魔力值。",
   "K_BUFF_DESC_OXYGENED": "可在水下呼吸。",
   "K_BUFF_DESC_DROWNING": "你无法呼吸！",
+  "K_BUFF_DESC_THORNS": "荆棘环绕着你。",
+  "K_BUFF_DESC_CABLE_BLOCK": "奇怪的信号干扰了建造……",
+  "K_BUFF_DESC_CABLE_BLOCK_VISION": "奇怪的信号让缆线消失了……",
+  "K_BUFF_DESC_XMAS_LUCKY_TREE": "感受圣诞气氛吧！/n运气提高100%。",
   "K_ENCHANT_NAME_10": "回响",
   "K_ENCHANT_DESC_10": "近战武器有{amount}%的几率连续攻击两次。",
   "K_ENCHANT_NAME_15x": "处决",
@@ -118,9 +122,5 @@
   "K_ENCHANT_DESC_26": "武器有{amount}%的几率使目标中毒。",
   "K_ENCHANT_NAME_27": "节奏",
   "K_ENCHANT_DESC_27": "攻击时有{amount}%的几率发出随机音符。",
-  "K_ENCHANT_DESC_28": "击杀敌人时，有{amount}%的几率产生生命精华，为你恢复生命值。",
-  "K_ENCHANT_DESC_RUNE_TRANSMUTE_MELEE": "将物品的伤害类型改为近战。",
-  "K_ENCHANT_DESC_RUNE_TRANSMUTE_RANGED": "将物品的伤害类型改为远程。",
-  "K_ENCHANT_DESC_RUNE_TRANSMUTE_MAGIC": "将物品的伤害类型改为魔法。",
-  "K_ENCHANT_DESC_RUNE_TRANSMUTE_MUSICAL": "将物品的伤害类型改为音乐。"
+  "K_ENCHANT_DESC_28": "击杀敌人时，有{amount}%的几率产生生命精华，为你恢复生命值。"
 }

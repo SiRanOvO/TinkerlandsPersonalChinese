@@ -227,7 +227,8 @@ function ShusiranChinese_SyncTextCaches() {
     for (var _t=0;_t<array_length(_tables);_t++) {
         var _table=_tables[_t]; if (!variable_global_exists(_table)) continue;
         var _db=variable_global_get(_table); if (!is_array(_db)) continue;
-        var _map=ShusiranChinese_RowMap(_db); var _bs=variable_struct_get(_s.bindings,_table);
+        var _map=(_table=="__DB_ITEM") ? _s.items : ShusiranChinese_RowMap(_db);
+        var _bs=variable_struct_get(_s.bindings,_table);
         for (var _i=0;_i<array_length(_bs);_i++) {
             var _b=_bs[_i]; var _key=_b[2];
             if (!variable_struct_exists(_map,_b[0])) continue;
@@ -247,7 +248,7 @@ function ShusiranChinese_SyncTextCaches() {
             if (_hasSets && _table=="__DB_ITEM" && _b[1][0]==94) {
                 ShusiranChinese_SyncSet(_sets,_id,_row,_native,_previous,_wanted);
             }
-            _db[_id]=ShusiranChinese_PathSet(_row,_b[1],0,_wanted);
+            if (_actual!=_wanted) _db[_id]=ShusiranChinese_PathSet(_row,_b[1],0,_wanted);
             variable_struct_set(_s.written,_slot,_wanted); _updated+=1;
         }
         variable_global_set(_table,_db);
@@ -346,7 +347,7 @@ OnModUpdate(function() {
         var _grid=ShusiranChinese_Grid(); var _locale=ShusiranChinese_Locale();
         if (is_undefined(_grid)) { _s.disabled="language_layout"; return; }
         var _changed=_s.grid!=_grid || _s.height!=ds_grid_height(_grid) || _s.locale!=_locale;
-        if (!_changed && _s.anchor>=0 && _s.anchor<ds_grid_height(_grid)) _changed=ds_grid_get(_grid,1,_s.anchor)!=_s.anchorText;
+        if (!_changed && _s.anchor>=0 && _s.anchor<_s.height) _changed=ds_grid_get(_grid,1,_s.anchor)!=_s.anchorText;
         if (_changed) ShusiranChinese_SafeRefresh();
     } catch (_error) {
         _s.fault=true; _s.disabled="adapter_exception";
