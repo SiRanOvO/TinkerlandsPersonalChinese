@@ -89,7 +89,7 @@
   "K_ENCHANT_NAME_10": "回响",
   "K_ENCHANT_DESC_10": "近战武器有{amount}%的几率连续攻击两次。",
   "K_ENCHANT_NAME_15x": "处决",
-  "K_ENCHANT_DESC_15x": "处决生命值低于{amount}%的非首领敌人。",
+  "K_ENCHANT_DESC_15x": "处决生命值低于{amount}%的敌人，对Boss无效。",
   "K_ENCHANT_DESC_01": "武器有{amount}%的几率点燃目标。",
   "K_ENCHANT_NAME_02": "岩浆爆炸",
   "K_ENCHANT_DESC_02": "使用该武器击杀敌人时，有{amount}%的几率引发岩浆爆炸。",

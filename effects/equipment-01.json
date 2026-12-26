@@ -72,6 +72,7 @@
   "K_ITEM_DESC_CORRUPTED_HEART": {"buffs":["damage_plus_20","disable_hp_regen"],"stats":["20%"]},
   "K_ITEM_DESC_SHARPENING_STONE": {"buffs":["pierce_plus_1"],"stats":["1"]},
   "K_ITEM_DESC_LEATHER_BOOTS": {"buffs":["increased_player_speed_leather_boots"],"stats":["15%"]},
+  "K_ITEM_DESC_SPEED_POTION": {"buffs":["potion_speed"],"stats":["75%"]},
   "K_ITEM_DESC_POISON_GLAND": {"buffs":["poison_gland"],"stats":["15%"]},
   "K_ITEM_DESC_TALISMAN": {"buffs":["talisman_reduce_spawn_rate"],"stats":["50%"]},
   "K_ITEM_DESC_FEATHER_COAT": {"buffs":["weapon_speed_increase_10","protection_from_snow"],"stats":["10%"]},

@@ -4,9 +4,10 @@
 
 A personal Simplified Chinese localization of Tinkerlands by SiRan. It applies when the game language is Simplified Chinese. Other languages keep their original text.
 
-Version 1.1.2 supports the public Steam release of Tinkerlands 0.4.2.1, including Xmas Island and the updated housing and sailing prompts.
+[Version 1.1.3](https://github.com/SiRanOvO/TinkerlandsPersonalChinese/releases/latest) supports the public Steam release of Tinkerlands 0.4.2.1.
 
 - Equipment and set descriptions cover triggers, affected stats, values and durations. Combined accessories list their individual effects.
+- Statue tooltips show how much Monster Fuel you need to activate each statue.
 - Materials, items, recipes and menus use consistent terminology. Quest hints preserve the original clues, and dialogue and death messages retain the game's humor.
 - Entries that no longer match after a game update keep the game's wording.
 

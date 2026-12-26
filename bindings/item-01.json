@@ -113,6 +113,7 @@
   [123,"accesory_warrior_prophecy",[19],"K_ITEM_DESC_WARRIORS_PROPHECY","index"],
   [124,"accesory_heavenly_amulet",[2],"K_ITEM_NAME_HEAVENLY_AMULET","text"],
   [125,"potion_speed",[2],"K_ITEM_NAME_SPEED_POTION","text"],
+  [125,"potion_speed",[19],"K_ITEM_DESC_SPEED_POTION","index"],
   [126,"potion_attack",[2],"K_ITEM_NAME_ATTACK_POTION","text"],
   [127,"potion_magic",[2],"K_ITEM_NAME_MAGIC_POTION","text"],
   [128,"potion_melee",[2],"K_ITEM_NAME_MELEE_POTION","text"],

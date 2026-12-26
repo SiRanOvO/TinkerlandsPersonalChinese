@@ -1,6 +1,38 @@
-// Native lang_item_type has no cases for these five types in build 26623239.
-// Alias only exact display strings in Scribble's element cache. Keep the native
-// type codes intact: combat, equipment, recipes and saves still use them.
+// Only redirect complete native render strings. Never edit gameplay fields.
+function ShusiranChinese_Alias(_s,_dict,_scribble,_raw,_text) {
+    var _original = _scribble(_raw);
+    if (_original.__text != _raw) return;
+    var _translated = _scribble(_text);
+    var _key = _raw + ":default";
+    var _originalRef = variable_struct_get(_dict,_key);
+    var _translatedRef = variable_struct_get(_dict,_text + ":default");
+    if (!is_struct(_originalRef) || !is_struct(_translatedRef)) return;
+    // Hold both elements strongly; Scribble itself caches weak refs.
+    array_push(_s.aliases,{key:_key,original:_original,originalRef:_originalRef,translated:_translated});
+    variable_struct_set(_dict,_key,_translatedRef);
+}
+
+// The statue tooltip is composed outside the language grid. Bind once per
+// distinct live fuel cost, preserving the renderer's colour and sprite markup.
+function ShusiranChinese_StatueLabels(_s,_dict,_scribble) {
+    if (!variable_global_exists("__DB_INTERACTABLE")) return;
+    var _rows=variable_global_get("__DB_INTERACTABLE");
+    if (!is_array(_rows)) return;
+    var _seen={};
+    var _prefix="["+_s.font+"][d#14470080]";
+    for (var _i=0;_i<array_length(_rows);_i++) {
+        var _row=_rows[_i];
+        if (!is_array(_row) || array_length(_row)<=82) continue;
+        var _cost=_row[82];
+        if (!(is_real(_cost)||is_int32(_cost)||is_int64(_cost)) || _cost<=0) continue;
+        var _n=string(_cost);
+        if (variable_struct_exists(_seen,_n)) continue;
+        variable_struct_set(_seen,_n,true);
+        var _fuel=_n+"[scale,4][sprItemMonsterFuel,0][/scale]";
+        ShusiranChinese_Alias(_s,_dict,_scribble,_prefix+"Consumes "+_fuel+" to power up.",_prefix+"启动需要消耗"+_fuel+"。");
+    }
+}
+
 function ShusiranChinese_SyncUILabels() {
     var _s = variable_global_get("__ShusiranUILabels");
     if (asset_get_index("__scribble_get_cache_state")<0 || asset_get_index("scribble")<0 || !variable_global_exists("__FONTS")) { _s.disabled=true; return; }
@@ -28,17 +60,10 @@ function ShusiranChinese_SyncUILabels() {
         for (var _i = 0; _i < array_length(_labels); _i++) {
             var _raw = _prefixes[_p] + _labels[_i];
             var _text = _prefixes[_p] + variable_struct_get(_s.labels,_labels[_i]);
-            var _original = _scribble(_raw);
-            var _translated = _scribble(_text);
-            var _key = _raw + ":default";
-            var _originalRef = variable_struct_get(_dict,_key);
-            var _translatedRef = variable_struct_get(_dict,_text + ":default");
-            if (!is_struct(_originalRef) || !is_struct(_translatedRef)) continue;
-            // Hold both elements strongly; Scribble itself caches weak refs.
-            array_push(_s.aliases,{key:_key,original:_original,originalRef:_originalRef,translated:_translated});
-            variable_struct_set(_dict,_key,_translatedRef);
+            ShusiranChinese_Alias(_s,_dict,_scribble,_raw,_text);
         }
     }
+    ShusiranChinese_StatueLabels(_s,_dict,_scribble);
     _s.cache = _dict;
 }
 

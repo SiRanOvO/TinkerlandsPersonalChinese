@@ -48,5 +48,7 @@ def validate(source, target, effects):
         if english == 'Null':
             assert value == 'Null' or key == 'K_ITEM_NAME_NULL', f'Hidden sentinel changed: {key}'
         elif re.search('[A-Za-z]{3}', TOKEN.sub('', english)) and not re.search('[\u3400-\u9fff]', value):
+            if key in ('K_CODEX_TAB_BOSSES', 'K_CODEX_KEYWORDS_BOSSES') and value == 'Boss':
+                continue
             assert key in ('K_MENU_ONLINE_USE_STEAM', 'K_MENU_ONLINE_DIRECT_CONNECTION',
                            'K_EOS', 'K_GENERAL_AFFIX_LAYOUT'), f'Untranslated text: {key}'

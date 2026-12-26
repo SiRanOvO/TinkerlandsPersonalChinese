@@ -526,6 +526,14 @@
       0.15
     ]
   ],
+  "potion_speed": [
+    [
+      [
+        3
+      ],
+      0.75
+    ]
+  ],
   "melee_crit_and_dmg": [
     [
       [

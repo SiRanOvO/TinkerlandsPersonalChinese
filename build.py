@@ -10,7 +10,7 @@ import zipfile
 from siranlib import LANGUAGES, check_version, script_record, verify_package
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '1.1.2'
+VERSION = '1.1.3'
 DISPLAY_NAME = 'SiRan‘s Presonal Chinese'
 PACKAGE_NAME = f'{DISPLAY_NAME}_{VERSION}.zip'
 
